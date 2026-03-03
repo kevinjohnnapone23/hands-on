@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Web Output</title>
+
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 20px;
+    }
+
+    table {
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+    th, td {
+        border: 1px solid #ccc;
+        padding: 6px 10px;
+        text-align: center;
+    }
+
+    button {
+        padding: 4px 8px;
+        cursor: pointer;
+    }
+
+    .even { color: green; }
+    .odd { color: blue; }
+
+</style>
+</head>
+<body>
+
+<h2>JavaScript Web Output</h2>
+
+<label for="txtNum">Insert Positive Number:</label>
+<input type="number" id="txtNum" min="0">
+<button id="btnInsert" type="button">Insert</button>
+<button id="btnClearInput" type="button">Clear</button>
+
+<br><br>
+
+<table>
+    <thead>
+        <tr>
+            <th>Number</th>
+            <th>Type</th>
+            <th>Edit</th>
+            <th>Remove</th>
+        </tr>
+    </thead>
+    <tbody id="tblBody"></tbody>
+</table>
+
+<br>
+
+<button id="btnClearAll" type="button">Clear Items</button>
+<button id="btnTotal" type="button" style="display:none;">Get Total</button>
+
+<h3 id="totalDisplay"></h3>
+
+<script src="main.js"></script>
+
+</body>
+</html>
